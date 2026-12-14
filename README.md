@@ -1,28 +1,30 @@
 
 # part-design-2
 
+Aim
 
-Aim:
+To create a 3D model of a stepped shaft with a rectangular central portion and cylindrical extensions on both sides using the Part Design workbench in CATIA 
+3DEXPERIENCE.
 
-To create a 3D solid model of the given component using 3DEXPERIENCE CATIA Part Design workbench by applying sketching and solid modelling features.
+Procedure
 
-Procedure:
+1. Open CATIA 3DEXPERIENCE and select the Part Design application.
+2. Create a new 3D Shape and open the Part Design workbench.
+3. Select the XY Plane and create a new sketch.
+4. Draw a rectangle using the Rectangle tool and specify the required dimensions.
+5. Exit the Sketcher workbench.
+6. Select the Pad command and enter the required thickness to create the central rectangular portion.
+7. Select one side face of the rectangular portion and create a new sketch.
+8. Draw a circle at the centre of the face and specify the required diameter.
+9. Exit the sketch and use the Pad command to create a cylindrical extension.
+10. Repeat the same procedure on the opposite face to create the second cylindrical extension.
+11. Add the required circular shoulder portions using suitable sketch and Pad operations.
+12. Apply the necessary dimensions and constraints to the model.
+13. Check the completed 3D model and save the part.
 
-1. Open the 3DEXPERIENCE CATIA software.
-2. Select the Part Design application.
-3. Create a new Part Design file.
-4. Select a reference plane (XY, YZ or ZX plane).
-5. Enter the Sketcher workbench and draw the required 2D geometry using sketching tools.
-6. Apply the necessary geometric and dimensional constraints to the sketch.
-7. Exit the Sketcher workbench.
-8. Use the Pad command to convert the 2D sketch into a 3D solid model.
-9. Apply additional features such as Pocket, Hole, Fillet and Chamfer wherever required.
-10. Modify the dimensions according to the given design specifications.
-11. Check the completed 3D model and save the part.
+Result
 
-Result:
-
-Thus, the required 3D solid model was successfully created using 3DEXPERIENCE CATIA Part Design by applying sketching and solid modelling operations.
+Thus, the 3D model of the stepped shaft with a rectangular central body and cylindrical extensions on both sides was successfully created using the Part Design workbench in CATIA 3DEXPERIENCE.
 
 https://drive.google.com/file/d/1aBRFTmpUJ5k-49uryOwraxVpv6JM-2l9/view?usp=drive_link
 
